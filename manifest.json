@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-04-28T08:27:32.000Z",
-  "skill_count": 21,
+  "skill_count": 87,
   "skills": [
     {
       "slug": "brand-kit-assistant",
@@ -106,6 +106,336 @@
       "slug": "migration-companion",
       "title": "Contentstack Migration Companion",
       "product": "Developer Experience"
+    },
+    {
+      "slug": "studio-adapt-collection-component",
+      "title": "Adapt a production collection-shaped component into a Studio List Section",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-analyze-project-fit",
+      "title": "Analyze project fit — pre-flight diagnostic for Studio install",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-author-composition-via-api",
+      "title": "Author a composition by API (the manual contract)",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-author-without-code",
+      "title": "Author a page in Studio — no code required",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-build-connected-template",
+      "title": "Build a Connected Template in Studio",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-build-freeform-template",
+      "title": "Build a Freeform template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-build-repeating-section",
+      "title": "Build a repeating Section — parent + child pattern",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-build-section",
+      "title": "Build a Section",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-byoc-end-to-end",
+      "title": "BYOC end-to-end — from registered components to a rendered Template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-choose-connected-vs-freeform",
+      "title": "Choose Connected vs Freeform Template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-configure-csr-vs-ssr",
+      "title": "Configure CSR vs SSR for a Studio composition route",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-configure-studio",
+      "title": "Configure a Studio project",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-decompose-design",
+      "title": "Decompose a design into Studio's three layers",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-decompose-site",
+      "title": "Decompose an entire site — one schema, N build sheets, zero duplicate registrations",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-deploy-studio-site",
+      "title": "Deploy a Studio site",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-design-section-from-jsx",
+      "title": "Design a section's linked schema from existing JSX",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-discover-sections",
+      "title": "Discover sections — propose a build-order from your existing routes",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-embed-composition",
+      "title": "Embed a Studio-managed region inside a code-owned page",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-enable-visual-experience",
+      "title": "Enable Visual Experience + Live Preview at the stack level",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-expose-section-props",
+      "title": "Expose Section Props",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-figma-generate-components",
+      "title": "Generate Studio components from a Figma design",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-gate-third-party-scripts",
+      "title": "Gate third-party scripts out of the Studio canvas",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-import-content",
+      "title": "Import content into Contentstack CTs — idempotent, resumable, asset-aware",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-import-design-tokens",
+      "title": "Import design tokens into Studio",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-install-contentstack-mcp",
+      "title": "Install Contentstack MCP — optional CMA auth + execution layer",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-install-live-preview",
+      "title": "Install Live Preview standalone",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-install-playwright-mcp",
+      "title": "Install Playwright MCP — optional acceleration layer",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-install-studio",
+      "title": "Install Studio in this project",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-migrate-ct-schema",
+      "title": "Migrate a Content Type schema — dry-run planned, dual-write executed, rollback documented",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-migrate-page-to-studio",
+      "title": "Migrate one hand-coded page to a Studio template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-pin-entry-to-freeform",
+      "title": "Pin Entry to Freeform Template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-pin-query-to-freeform",
+      "title": "Pin a CDA query to a Freeform template",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-plan-studio-architecture",
+      "title": "Plan the Studio architecture from project requirements",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-provision-studio-project",
+      "title": "Provision Studio Project (API-first)",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-provision-studio-stack",
+      "title": "Provision Studio Stack (CTs, entries, assets)",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-register-breakpoints",
+      "title": "Register Breakpoints (default + tablet + mobile)",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-register-component",
+      "title": "Register a component with Studio",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-register-json-rte",
+      "title": "Register a JSON RTE renderer",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-setup-local-https-canvas",
+      "title": "Set up locally-trusted HTTPS for the canvas-app",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-setup-section-preview",
+      "title": "Set up the section preview route",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-setup-template-preview-routes",
+      "title": "Wire template preview routes",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-start-here-zero-knowledge",
+      "title": "Start here — Studio from zero",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-studio-tour",
+      "title": "Studio Tour — start here",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-troubleshoot",
+      "title": "Troubleshoot Studio — symptom router",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-troubleshoot-canvas",
+      "title": "Troubleshoot Studio canvas issues",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-troubleshoot-composition-resolution",
+      "title": "Troubleshoot composition URL resolution",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-troubleshoot-data-binding",
+      "title": "Troubleshoot Studio data binding",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-troubleshoot-ssr-rendering",
+      "title": "Troubleshoot Studio SSR / RSC rendering failures",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-authoring-headlessly",
+      "title": "What API-authoring a composition means",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-auto-binding",
+      "title": "How auto-binding works",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-canvas-url",
+      "title": "What is the Canvas URL?",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-canvas-vs-component",
+      "title": "`<StudioCanvas />` vs `<StudioComponent />` — the Sections-vs-Templates axis",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-installation",
+      "title": "What installing Studio adds to your project",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-linked-schemas",
+      "title": "What is a linked schema?",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-section-slots",
+      "title": "What is a Section Slot?",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-sections",
+      "title": "What is a Section?",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-understand-templates",
+      "title": "What is a Template?",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-upgrade-studio-sdk",
+      "title": "Upgrade the Studio SDK packages",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-use-condition-block",
+      "title": "Use a Condition Block",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-use-repeater",
+      "title": "Use a Repeater",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-use-section-slot",
+      "title": "Use a Section Slot",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-verify-setup",
+      "title": "Verify Studio setup end-to-end",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-verify-visual-parity",
+      "title": "Verify visual parity — composed vs production, Section by Section",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-wire-component-default-data",
+      "title": "Wire Component Default Data",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-wire-external-data",
+      "title": "Wire External Data",
+      "product": "Studio"
+    },
+    {
+      "slug": "studio-wire-variant-alias",
+      "title": "Wire a route-level branch to variant aliases",
+      "product": "Studio"
     }
   ]
 }
