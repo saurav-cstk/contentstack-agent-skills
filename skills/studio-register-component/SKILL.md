@@ -162,6 +162,12 @@ Both surface author variability the array-prop path can't. Choose by the constra
 
 The narrow non-CMS use for `type: "array"` / `type: "object"` remains: authoring-time-only configuration where a marketer *should* type values in by hand (e.g. a "tags" prop not stored in CMS).
 
+**⛔ Before you register a whole-array/object component (a `Card Grid` / `Article Grid` that `.map()`s internally), confirm a matching multi-valued field exists on the CT it will bind against.** A single array prop collapses the entire list to **one binding point** — Studio never exposes the per-item fields, so binding correctness rests entirely on that one array field resolving. If the target CT has **no** multi-Reference / Modular Block / `multiple:true` Group / scalar-multi to feed it (e.g. an `Article List` page CT that holds only `Title`/`URL`/`SEO` and references its articles nowhere), the prop has nothing to bind to and the component renders its `defaultValue` array forever — placeholder cards that read as real content in Design Mode. Two correct moves:
+- **The source lives in a different CT** (articles, products) → add a multi-Reference on the page CT ([`migrate-ct-schema`](../studio-migrate-ct-schema/SKILL.md)) or pin a query ([`pin-query-to-freeform`](../studio-pin-query-to-freeform/SKILL.md)) **before** binding; or
+- **Prefer atomic + Repeater** — register the leaf card's fields as atomic components and iterate with a Repeater + child Section ([`build-repeating-section`](../studio-build-repeating-section/SKILL.md)), so per-item binding is visible and verifiable in Studio rather than hidden inside one array prop.
+
+`build-section` Step 5e enforces this at bind time; catching it at registration saves a round trip.
+
 ## Tolerant image signatures — accept `string | { url }` on every `imageurl` prop
 
 Every `imageurl`-typed prop must accept both a plain URL string AND a Contentstack asset object with a `.url` field. Contentstack stores assets as objects (`{ url, filename, uid, … }`); the picker sometimes binds the object, sometimes the `.url` sub-field, depending on the depth of the picked path.
